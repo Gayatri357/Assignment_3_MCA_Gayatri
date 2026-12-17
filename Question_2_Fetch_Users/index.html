@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch Users - Assignment 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Fetch Users</h1>
+        <p>Click the button below to retrieve user information from the API.</p>
+
+        <button id="fetchButton" type="button" onclick="getUsers()">Fetch Users</button>
+
+        <p id="message" role="status" aria-live="polite"></p>
+        <section id="usersContainer" class="users-grid" aria-label="User information"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
